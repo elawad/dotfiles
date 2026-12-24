@@ -25,8 +25,8 @@ brew install awscli
 brew install gimme-aws-creds
 brew install opensearch
 brew install opensearch-dashboards
-brew install postgresql@14
-brew services start postgresql@14 # Auto startup
+brew install postgresql@18
+brew services start postgresql@18 # Auto startup
 
 
 echo "--- Developer Casks ---"

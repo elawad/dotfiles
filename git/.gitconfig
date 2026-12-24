@@ -5,6 +5,7 @@
 
 [core]
   editor = zed --wait
+  excludesfile = ~/.gitignore
 
 [color]
   ui = auto

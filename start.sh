@@ -19,6 +19,7 @@ cp aws/credentials ~/.aws/credentials
 
 cp git/ssh.config ~/.ssh/config
 cp git/.gitconfig ~/.gitconfig
+cp git/.gitignore ~/.gitignore
 cp git/home.gitconfig ~/code/home/.gitconfig
 
 cp iterm2/com.googlecode.iterm2.plist ~/Library/Preferences/com.googlecode.iterm2.plist
